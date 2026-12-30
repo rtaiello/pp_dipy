@@ -48,3 +48,21 @@ Qualitative results for symmetric diffeomorphic registration with CC over 3D med
 ### Affine Registration
 Qualitative results for affine registration with MI over 3D medical images. The images are presented in a 3 x 4 grid, with the first row representing the axial axis, the second row the coronal axis, and the third row the sagittal axis. In the first column of each row, the moving image obtained using PET modality is shown, while in the second column, the fixed image obtained using MRI modality is displayed. The third column shows the moving image transformed using Clear, while the fourth column shows the moving image transformed using PPIR(MPC). The transformed images are highlighted by red and green frames, respectively.
 ![Image Results](https://github.com/rtaiello/pp_dipy/blob/main/github_images/linear_mi_3d.png)
+
+## Cite this work
+```bibtex
+@article{taiello2024privacy,
+  title     = {Privacy preserving image registration},
+  author    = {Taiello, Riccardo and {\"O}nen, Melek and Capano, Francesco and Humbert, Olivier and Lorenzi, Marco},
+  journal   = {Medical Image Analysis},
+  volume    = {94},
+  pages     = {103129},
+  year      = {2024},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.media.2024.103129}
+}
+```
+See also the MICCAI 2022 code: [rtaiello/pp_image_registration](https://github.com/rtaiello/pp_image_registration).
+
+## License
+This repository is based on [DIPY](https://github.com/dipy/dipy) and is distributed under DIPY's BSD 3-Clause license (see [LICENSE](LICENSE)).
